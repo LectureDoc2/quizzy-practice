@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "category": "Mathematics",
+    "language": "de"
+  },
+  "quizzes": [
+    {
+      "id": "analysis",
+      "file": "analysis-quiz.de.json",
+      "description": "Funktionen, Differential- und Integralrechnung.",
+      "keywords": [
+        "Ableitung",
+        "Integral",
+        "Grenzwert",
+        "Elastizität",
+        "Lagrange"
+      ]
+    },
+    {
+      "id": "lineare-algebra",
+      "file": "lineare-algebra-quiz.de.json",
+      "description": "Vektoren, Matrizen, Determinanten und lineare Gleichungssysteme.",
+      "keywords": [
+        "Skalarprodukt",
+        "Gauß-Algorithmus",
+        "Cramer-Regel"
+      ]
+    }
+  ]
+}

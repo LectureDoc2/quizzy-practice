@@ -1,0 +1,8 @@
+{
+  "resultsSeconds": 120,
+  "include": [
+    "it_security/catalog.json",
+    "mathematics/catalog.json",
+    "programming/catalog.json"
+  ]
+}

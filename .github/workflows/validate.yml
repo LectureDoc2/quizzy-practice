@@ -1,0 +1,57 @@
+name: Validate
+
+# Checks the quizzes the way the server will. It has no secrets and may only
+# read, because it runs on what a pull request contains. The server repeats
+# every check: this one is here so that authors see a mistake before it counts.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # The ruleset of `main` requires this name.
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: practice
+          persist-credentials: false
+
+      # The version of Quizzy on the server, so that both judge alike.
+      - name: Read which version of Quizzy to check with
+        id: quizzy
+        run: |
+          version=$(tr -d '[:space:]' < practice/.quizzy-version)
+          [[ "$version" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "::error::.quizzy-version must be a tag or commit"; exit 1; }
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: LectureDoc2/quizzy
+          ref: ${{ steps.quizzy.outputs.version }}
+          path: quizzy
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: quizzy/package.json
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+
+      - name: Install Quizzy
+        run: pnpm install --frozen-lockfile --filter "@quizzy/cli..."
+        working-directory: quizzy
+
+      - name: Check the quizzes
+        run: node quizzy/packages/cli/src/validate-practice.js practice

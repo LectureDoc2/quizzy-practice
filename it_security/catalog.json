@@ -1,0 +1,56 @@
+{
+  "defaults": {
+    "category": "IT Security"
+  },
+  "quizzes": [
+    {
+      "id": "blockciphers",
+      "file": "blockciphers-quiz.en.json",
+      "description": "Block ciphers and their modes of operation.",
+      "keywords": [
+        "Cryptography",
+        "AES",
+        "DES",
+        "Padding"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "tor",
+      "file": "tor-quiz.en.json",
+      "description": "How onion routing works.",
+      "keywords": [
+        "Anonymity",
+        "Onion Services",
+        "Networks"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "sec-tcp",
+      "file": "sec-tcp-quiz.de.json",
+      "description": "TCP und Angriffe darauf.",
+      "keywords": [
+        "Netzwerke",
+        "Port-Scans",
+        "Denial-of-Service"
+      ],
+      "language": "de"
+    },
+    {
+      "id": "cybersecurity-einfuehrung",
+      "file": "cybersecurity-einfuehrung-quiz.de.json",
+      "description": "Angriffe, Schwachstellen, Schadsoftware und Schutzmaßnahmen im Überblick.",
+      "lecturer": "Prof. Dr. Michael Eichberg",
+      "keywords": [
+        "Schutzziele",
+        "Ransomware",
+        "Phishing",
+        "CVE",
+        "Backups",
+        "Post-Quanten-Kryptografie"
+      ],
+      "language": "de"
+    }
+  ]
+}

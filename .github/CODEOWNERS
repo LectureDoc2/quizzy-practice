@@ -1,0 +1,5 @@
+# Changes to these files need a review by their owner. Everything else, the
+# quizzes and the catalogs of the subjects, is up to the authors.
+/.github/         @Delors
+/.quizzy-version  @Delors
+/practice.json    @Delors
