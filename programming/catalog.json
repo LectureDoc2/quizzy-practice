@@ -1,0 +1,115 @@
+{
+  "defaults": {
+    "category": "Programming",
+    "lecturer": "Prof. Dr. Michael Eichberg",
+    "language": "de"
+  },
+  "quizzes": [
+    {
+      "id": "prog-einfuehrung",
+      "file": "prog-einfuehrung-quiz.de.json",
+      "lecture": "Programmierung 1",
+      "unit": "Einführung in die Programmierung",
+      "description": "Programmiersprachen und -paradigmen, Algorithmen, Syntax und Semantik.",
+      "keywords": [
+        "Algorithmen",
+        "EBNF",
+        "Komplexität"
+      ]
+    },
+    {
+      "id": "java-einfuehrung",
+      "file": "java-einfuehrung-quiz.de.json",
+      "lecture": "Programmierung 1",
+      "unit": "Java – Einführung",
+      "description": "Datentypen, Operatoren, Schleifen und Methoden.",
+      "keywords": [
+        "Java",
+        "Datentypen",
+        "Operatoren",
+        "Schleifen",
+        "Methoden"
+      ]
+    },
+    {
+      "id": "java-arrays",
+      "file": "java-arrays-quiz.de.json",
+      "lecture": "Programmierung 1",
+      "unit": "Java – Felder (Arrays)",
+      "description": "Ein- und mehrdimensionale Felder, Felder als Parameter, variable Parameterlisten.",
+      "keywords": [
+        "Java",
+        "Arrays",
+        "Varargs"
+      ]
+    },
+    {
+      "id": "java-oo",
+      "file": "java-oo-vererbung-quiz.de.json",
+      "lecture": "Programmierung 1",
+      "unit": "Java – Objektorientierte Programmierung",
+      "description": "Klassen, Objekte, Kapselung, Vererbung, Polymorphie und Exceptions.",
+      "keywords": [
+        "Java",
+        "Klassen",
+        "Vererbung",
+        "Polymorphie",
+        "Exceptions"
+      ]
+    },
+    {
+      "id": "java-konzepte",
+      "file": "java-konzepte-quiz.de.json",
+      "lecture": [
+        "Programmierung 1",
+        "Programmierung 2"
+      ],
+      "description": "Objektorientierung, Lambdas, Streams, Generics und Ausnahmen im Überblick.",
+      "keywords": [
+        "Java",
+        "Interfaces",
+        "Records",
+        "Lambdas",
+        "Streams",
+        "Exceptions"
+      ]
+    },
+    {
+      "id": "html-konzepte",
+      "file": "html-grundlagen-quiz.de.json",
+      "lecture": "Web-Engineering",
+      "unit": "HTML",
+      "description": "Aufbau von HTML-Dokumenten, DOM und semantisches HTML.",
+      "keywords": [
+        "HTML",
+        "DOM",
+        "Barrierefreiheit"
+      ]
+    },
+    {
+      "id": "css-konzepte",
+      "file": "css-grundlagen-quiz.de.json",
+      "lecture": "Web-Engineering",
+      "unit": "CSS",
+      "description": "Selektoren, Kaskade, Einheiten, Box-Modell und Layout.",
+      "keywords": [
+        "CSS",
+        "Selektoren",
+        "Box-Modell"
+      ]
+    },
+    {
+      "id": "javascript-konzepte",
+      "file": "javascript-grundlagen-quiz.de.json",
+      "lecture": "Web-Engineering",
+      "unit": "JavaScript",
+      "description": "Typen und Operatoren, Funktionen, Destrukturierung, Klassen und Prototypen.",
+      "keywords": [
+        "JavaScript",
+        "ECMAScript",
+        "JSON",
+        "Prototypen"
+      ]
+    }
+  ]
+}
