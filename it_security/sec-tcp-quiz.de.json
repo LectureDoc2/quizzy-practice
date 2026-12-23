@@ -1,5 +1,6 @@
 {
   "title": "Netzwerksicherheit: TCP und Angriffe",
+  "showCorrectAnswers": true,
   "questions": [
     {
       "type": "multiple-choice",

@@ -1,5 +1,6 @@
 {
   "title": "Mathematik: Funktionen, Differential- und Integralrechnung",
+  "showCorrectAnswers": true,
   "questions": [
     {
       "type": "multiple-choice",
