@@ -7,10 +7,10 @@
       "id": "blockciphers",
       "file": "blockciphers-quiz.en.json",
       "description": "Block ciphers and their modes of operation.",
+      "lecturer": "Prof. Dr. Michael Eichberg",
       "keywords": [
         "Cryptography",
         "AES",
-        "DES",
         "Padding"
       ],
       "language": "en"
@@ -19,10 +19,10 @@
       "id": "tor",
       "file": "tor-quiz.en.json",
       "description": "How onion routing works.",
+      "lecturer": "Prof. Dr. Michael Eichberg",
       "keywords": [
         "Anonymity",
-        "Onion Services",
-        "Networks"
+        "Onion Services"
       ],
       "language": "en"
     },
@@ -30,6 +30,7 @@
       "id": "sec-tcp",
       "file": "sec-tcp-quiz.de.json",
       "description": "TCP und Angriffe darauf.",
+      "lecturer": "Prof. Dr. Michael Eichberg",
       "keywords": [
         "Netzwerke",
         "Port-Scans",
