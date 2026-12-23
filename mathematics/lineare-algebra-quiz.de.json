@@ -1,5 +1,6 @@
 {
   "title": "Lineare Algebra",
+  "showCorrectAnswers": true,
   "questions": [
     {
       "type": "multiple-choice",

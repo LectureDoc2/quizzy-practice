@@ -1,5 +1,6 @@
 {
   "title": "Block Ciphers and Operations Modes",
+  "showCorrectAnswers": true,
   "questions": [
     {
       "type": "multiple-choice",

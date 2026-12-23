@@ -1,6 +1,7 @@
 {
   "title": "Java – grundlegende Konzepte",
   "secret": "jzi9hnfn6cqO/h7HklslsI9/ijrGVJKm",
+  "showCorrectAnswers": true,
   "questions": [
     {
       "type": "multiple-choice",
