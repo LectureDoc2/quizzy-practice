@@ -1,6 +1,9 @@
 name: Validate
 
-# Checks the quizzes the way the server will. It has no secrets and may only
+# Checks practice.json, every catalog.json and every quiz, with Quizzy's own
+# `validate-practice`. README.md lists what fails and what is only a warning.
+#
+# It has no secrets and may only
 # read, because it runs on what a pull request contains. The server repeats
 # every check: this one is here so that authors see a mistake before it counts.
 on:
@@ -25,6 +28,8 @@ jobs:
         with:
           path: practice
           persist-credentials: false
+          # With the state before the pull request, to tell which files it changes.
+          fetch-depth: 2
 
       # The version of Quizzy on the server, so that both judge alike.
       - name: Read which version of Quizzy to check with
@@ -53,5 +58,5 @@ jobs:
         run: pnpm install --frozen-lockfile --filter "@quizzy/cli..."
         working-directory: quizzy
 
-      - name: Check the quizzes
+      - name: Check the catalogs and the quizzes
         run: node quizzy/packages/cli/src/validate-practice.js practice

@@ -51,14 +51,16 @@ A quiz appears only if the `catalog.json` in the same folder lists it.
 Only `id` and `file` are required. The `id` becomes part of the link to the quiz: lowercase
 letters, digits and hyphens, not used by another quiz, and best never changed. The
 other properties help students find the quiz. What `defaults` at the top of the file
-states, such as the language, applies to every entry that does not say otherwise. Write names of
+states, such as the language, applies to every entry that does not say otherwise. If a property does
+not apply to your quiz, write `null`, for example `"lecture": null`. Write names of
 lectures and lecturers exactly as in the other entries.
 
 ## 4. Wait for the check, then merge
 
 After a minute or two, the pull request shows whether the check **validate** has passed.
 
-- **It passed:** choose **Merge pull request**. The quiz appears on the practice page
+- **It passed:** look at **Files changed** first. A warning there names something that is
+  missing, such as the lecture, or that you may not have meant. Then choose **Merge pull request**. The quiz appears on the practice page
   within ten minutes or so.
 - **It failed:** click **Details**, then **Summary**. It names the file, the line and
   the reason. Correct the file on your branch, as in step 3; the check runs again.
