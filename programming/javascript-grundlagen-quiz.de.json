@@ -2,7 +2,6 @@
   "title": "JavaScript – Grundlagen",
   "description": "Selbstlernquiz zu den Grundlagen von JavaScript.",
   "author": "Dieses Quiz wurde von Prof. Dr. Michael Eichberg mit Hilfe von Claude Opus 5.5 am 2026-12-10 erstellt. Quelle: Foliensatz „Webprogrammierung mit JavaScript“ (web-javascript/folien.de.md, Version 2.1.2.3), Folien „Historie“ bis „Grundlagen von ECMAScript Modulen“ samt eingebundener Code-Beispiele; Express und die folgenden Folien sind ausgenommen.",
-  "secret": "9fa9uYc23m8upwJK+NJzcj9QCiF2GFVN",
   "recordResults": "none",
   "leaderboard": "complete",
   "showCorrectAnswers": true,

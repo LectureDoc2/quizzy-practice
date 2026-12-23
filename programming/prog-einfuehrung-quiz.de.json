@@ -2,7 +2,6 @@
   "title": "Einführung in die Programmierung",
   "description": "Selbstlernquiz zum Foliensatz „Einführung in die Programmierung“: KI in der Softwareentwicklung, Programmiersprachen und -paradigmen, Algorithmen und ihre Eigenschaften, Syntax und Semantik sowie EBNF. In Multiple-Choice-Fragen können beliebig viele Optionen richtig sein.",
   "author": "Dieses Quiz wurde von Prof. Dr. Michael Eichberg mit Hilfe von Claude Opus 5.5 am 2026-11-30 erstellt. Quelle: Foliensatz „Einführung in die Programmierung“ (prog-einfuehrung/folien.de.md, Version 1.3.0.1).",
-  "secret": "maTACHPBkrm5RVFmscfwektvzT+wgWyT",
   "recordResults": "none",
   "showCorrectAnswers": true,
   "questions": [

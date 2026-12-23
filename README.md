@@ -22,7 +22,7 @@ pull request (**Files changed**), and all of them on the page of the run (**Summ
 
 | | `practice.json`, `catalog.json` | Quizzes |
 |---|---|---|
-| ✗ **Fails**: does not work | Not valid JSON; a wrong value, such as `"language": "german"`; an `id` used twice; a quiz file that does not exist | Not valid JSON; a missing or wrong value, such as a question without an answer; larger than 1 MB; an unsuitable file name |
+| ✗ **Fails**: does not work | Not valid JSON; a wrong value, such as `"language": "german"`; an `id` used twice; a quiz file that does not exist | Not valid JSON; a missing or wrong value, such as a question without an answer; larger than 1 MB; an unsuitable file name; a `secret` property |
 | ✗ **Fails**: would be ignored | An unknown or misspelt property; a property given twice; a catalog that `practice.json` does not include | An unknown or misspelt property; a property given twice; a quiz that no catalog lists |
 | ! **Warning**: missing | `category`, `description`, `lecturer`, `lecture`, `unit`, `keywords`, `language` | `title`, `showCorrectAnswers` |
 | ! **Warning**: worth a look | Two spellings of the same lecture, lecturer or category | Formulas that lost a backslash, patterns that let students guess, and other advice |
