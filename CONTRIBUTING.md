@@ -5,8 +5,8 @@ browser. Nothing has to be installed.
 
 **Before you start:**
 
-- Everything here is public, including the correct answers and the quiz's
-  `secret`. Never add a quiz that you also use for bonus points or an exam.
+- Everything here is public, including the correct answers. Remove the
+  `secret` property. A practice quiz has no presenter. Never add a quiz that you also use for bonus points or an exam.
 - Name only yourself as lecturer, or colleagues who agreed to it.
 - Use only texts and pictures you may publish.
 
